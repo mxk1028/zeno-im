@@ -1,0 +1,26 @@
+{
+  "name": "zeno",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server/dev.js",
+    "dev:client": "vite --host 0.0.0.0",
+    "dev:api": "node server/index.js",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.17.0",
+    "@openim/wasm-client-sdk": "^3.8.3-patch.13",
+    "@vitejs/plugin-vue": "^6.0.7",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16",
+    "vue": "^3.5.38"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0",
+    "vue-tsc": "^3.1.7"
+  }
+}
